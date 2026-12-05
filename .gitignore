@@ -4,3 +4,4 @@ data/
 .env
 .spotify_cache
 fluxo_git.txt
+gcp-credentials.json
